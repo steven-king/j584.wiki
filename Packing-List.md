@@ -19,11 +19,8 @@ Need this for evening bugs.
 I use this all the time. Mine is cheap from Wal-Mart.
 
 
-[Joby GPM-A1EN GorillaPod](http://www.amazon.com/gp/product/B0038YWLCA?ie=UTF8&camp=213733&creative=393185&creativeASIN=B0038YWLCA&linkCode=shr&tag=readingforyou-20&linkId=P3LDWTFX2Z4QZ5JC&=electronics&qid=1421342325&sr=1-10&keywords=joby+gorilla+pod)
-
-or 
-
-[Manfrotto 709 Digi Tabletop Tripod](http://www.bhphotovideo.com/bnh/controller/home?O=&sku=283757&Q=&is=REG&A=details)
+[Joby GPM-A1EN GorillaPod](http://www.amazon.com/gp/product/B0038YWLCA?ie=UTF8&camp=213733&creative=393185&creativeASIN=B0038YWLCA&linkCode=shr&tag=readingforyou-20&linkId=P3LDWTFX2Z4QZ5JC&=electronics&qid=1421342325&sr=1-10&keywords=joby+gorilla+pod) or 
+ [Manfrotto 709 Digi Tabletop Tripod](http://www.bhphotovideo.com/bnh/controller/home?O=&sku=283757&Q=&is=REG&A=details)
 
 
 2 [Global Power Plug Adapter](http://www.amazon.com/gp/product/B002G90I3M?ie=UTF8&camp=213733&creative=393185&creativeASIN=B002G90I3M&linkCode=shr&tag=readingforyou-20&linkId=SDWB2X4XMMUNMORF&psc=1)
