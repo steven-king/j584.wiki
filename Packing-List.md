@@ -6,6 +6,8 @@ These are incredible – probably the single most important piece of clothing in
 
 2 [Quick Dry running socks](http://www.amazon.com/gp/product/B00IIKBOF4/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00IIKBOF4&linkCode=as2&tag=readingforyou-20&linkId=D7INYNRABVLEUUWA)
 
+[Womens Timberland Walking Shoes](http://www.google.com/aclk?sa=L&ai=CVO5RDzPRVITXLczshAS74IKQAfGztc4F2bbRvMcB2en9z8cCCAkQGyDezc8eKCJgycajiqSkxBHIAQeqBCZP0DoM9PnxvY4b1JyYWJiiLWpJ5uNc5en3ctv-td9GvZeo5Z9OlMAFBaAGJoAH24COFYgHAZAHAqgHpr4b4BKU6ImxicHL6Z8B&sig=AOD64_08CuLA8pNF0F3FF6iokwyKEq2H1w&adurl=http://rover.ebay.com/rover/1/711-117182-37290-0/2%3Fmtid%3D1588%26kwid%3D1%26crlp%3D53601919689_324272%26itemid%3D281525377906%26targetid%3D87946130649%26rpc%3D0.15%26rpc_upld_id%3D42729%26device%3Dc%26mpre%3Dhttp%253A%252F%252Fwww.ebay.com%252Fitm%252Flike%252F281525377906%253Flpid%253D82%2526chn%253Dps%26adtype%3Dpla&ctype=5&rct=j&q=&ei=DzPRVMCpKtLfsATNq4HYAg&ved=0CLoEEMM8MBw)
+
 [Eagle Creek Pack-It shoe sac](http://www.amazon.com/gp/product/B00F9S8RHG?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00F9S8RHG&linkCode=shr&tag=readingforyou-20&linkId=ENZZPX7VPOQ2AH66&=apparel&qid=1421334990&sr=1-1&keywords=eagle+creek+shoe+sac) 
 This doubles as a dirty clothes bag.
 
