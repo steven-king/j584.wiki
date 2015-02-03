@@ -32,9 +32,7 @@ I use this all the time. Mine is cheap from Wal-Mart.
 2 [Global Power Plug Adapter](http://www.amazon.com/gp/product/B002G90I3M?ie=UTF8&camp=213733&creative=393185&creativeASIN=B002G90I3M&linkCode=shr&tag=readingforyou-20&linkId=SDWB2X4XMMUNMORF&psc=1)
 
 
-[Good Headlamp](http://www.amazon.com/gp/product/B009064MWC?ie=UTF8&camp=213733&creative=393177&creativeASIN=B009064MWC&linkCode=shr&tag=readingforyou-20&linkId=RJQVLH2KMPORUAXW&=sporting-goods&qid=1421341802&sr=1-1&keywords=Petzl+Tikka+Plus+2+headlamp)
-
-Better than a flash light.
+[Good Headlamp](http://www.amazon.com/gp/product/B009064MWC?ie=UTF8&camp=213733&creative=393177&creativeASIN=B009064MWC&linkCode=shr&tag=readingforyou-20&linkId=RJQVLH2KMPORUAXW&=sporting-goods&qid=1421341802&sr=1-1&keywords=Petzl+Tikka+Plus+2+headlamp) Better than a flash light.
 
 
 [Eagle Creek Pack-it Set.](http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=eagle%20creek%20packit%20) This really does make packing easier and tighter/smaller.
