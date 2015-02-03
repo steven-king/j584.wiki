@@ -1,10 +1,10 @@
 
-4 [Exofficio Give-n-go Boxer briefs](http://www.amazon.com/gp/product/B001M0MN16?ie=UTF8&camp=213733&creative=393177&creativeASIN=B001M0MN16&linkCode=shr&tag=readingforyou-20&linkId=THSSLARF3YVEETJ3&qid=1421335828&sr=8-1&keywords=exofficio+give+n+go%20)
+4 [Exofficio Give-n-go Boxer briefs](http://www.amazon.com/gp/product/B001M0MN16?ie=UTF8&camp=213733&creative=393177&creativeASIN=B001M0MN16&linkCode=shr&tag=readingforyou-20&linkId=THSSLARF3YVEETJ3&qid=1421335828&sr=8-1&keywords=exofficio+give+n+go%20) | [ExOfficio Women's Give-N-Go Lacy Low Rise Bikini](http://www.amazon.com/ExOfficio-Womens-Give-N-Go-Lacy-Bikini/dp/B0043EW0M0/ref=pd_sim_sg_1?ie=UTF8&refRID=1GKEXKZZ0AZHWH8BFSZ4)
 
 These are incredible – probably the single most important piece of clothing in my pack. Super lightweight, easy to wash, and they dry in about an hour. And they feel incredible and can easily double as spandex for underneath your running shorts. I definitely don’t need four pair, but it’s nice to not have to always be washing.
 
 
-[Quick Dry running socks](http://www.amazon.com/gp/product/B00IIKBOF4/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00IIKBOF4&linkCode=as2&tag=readingforyou-20&linkId=D7INYNRABVLEUUWA)
+2 [Quick Dry running socks](http://www.amazon.com/gp/product/B00IIKBOF4/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00IIKBOF4&linkCode=as2&tag=readingforyou-20&linkId=D7INYNRABVLEUUWA)
 
 [Eagle Creek Pack-It shoe sac](http://www.amazon.com/gp/product/B00F9S8RHG?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00F9S8RHG&linkCode=shr&tag=readingforyou-20&linkId=ENZZPX7VPOQ2AH66&=apparel&qid=1421334990&sr=1-1&keywords=eagle+creek+shoe+sac) 
 This doubles as a dirty clothes bag.
@@ -12,9 +12,43 @@ This doubles as a dirty clothes bag.
 [Eagle Creek Money Belt](http://www.amazon.com/gp/product/B0054IGUXO?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0054IGUXO&linkCode=shr&tag=readingforyou-20&linkId=VI3UEEUBMVHOYCKS&qid=1421335010&sr=8-4&keywords=eagle+creek+brown+money+belt)
 
 
-[ExOfficio Long Sleeve shirts](http://www.amazon.com/gp/product/B00FAN85H2?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00FAN85H2&linkCode=shr&tag=readingforyou-20&linkId=Q6YFWUR2OHNBTF72&=apparel&qid=1421336050&sr=1-17&keywords=exofficio+long+sleeve+shirt)
+2 [ExOfficio Long Sleeve shirts](http://www.amazon.com/gp/product/B00FAN85H2?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00FAN85H2&linkCode=shr&tag=readingforyou-20&linkId=Q6YFWUR2OHNBTF72&=apparel&qid=1421336050&sr=1-17&keywords=exofficio+long+sleeve+shirt)
 Need this for evening bugs.
 
 [Quick Dry Towel](http://www.amazon.com/gp/product/B000AM82R6?ie=UTF8&camp=213733&creative=393177&creativeASIN=B000AM82R6&linkCode=shr&tag=readingforyou-20&linkId=DD2SATEHGFTJAGUX&=aps&qid=1421336191&sr=1-2-catcorr&keywords=Aquis+Adventure)
 I use this all the time. Mine is cheap from Wal-Mart.
 
+
+[Joby GPM-A1EN GorillaPod](http://www.amazon.com/gp/product/B0038YWLCA?ie=UTF8&camp=213733&creative=393185&creativeASIN=B0038YWLCA&linkCode=shr&tag=readingforyou-20&linkId=P3LDWTFX2Z4QZ5JC&=electronics&qid=1421342325&sr=1-10&keywords=joby+gorilla+pod)
+
+or 
+
+[Manfrotto 709 Digi Tabletop Tripod](http://www.bhphotovideo.com/bnh/controller/home?O=&sku=283757&Q=&is=REG&A=details)
+
+
+2 [Global Power Plug Adapter](http://www.amazon.com/gp/product/B002G90I3M?ie=UTF8&camp=213733&creative=393185&creativeASIN=B002G90I3M&linkCode=shr&tag=readingforyou-20&linkId=SDWB2X4XMMUNMORF&psc=1)
+
+
+[Good Headlamp](http://www.amazon.com/gp/product/B009064MWC?ie=UTF8&camp=213733&creative=393177&creativeASIN=B009064MWC&linkCode=shr&tag=readingforyou-20&linkId=RJQVLH2KMPORUAXW&=sporting-goods&qid=1421341802&sr=1-1&keywords=Petzl+Tikka+Plus+2+headlamp)
+
+Better than a flash light.
+
+
+[Eagle Creek Pack-it Set.](http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=eagle%20creek%20packit%20) This really does make packing easier and tighter/smaller.
+
+[TSA Locks](http://www.amazon.com/gp/product/B004LLCTTY?ie=UTF8&camp=213733&creative=393177&creativeASIN=B004LLCTTY&linkCode=shr&tag=readingforyou-20&linkId=52HB4IDYFIISTKQJ&psc=1) | [Cable](http://www.amazon.com/gp/product/B00HUR5Y0W?ie=UTF8&camp=213733&creative=393185&creativeASIN=B00HUR5Y0W&linkCode=shr&tag=readingforyou-20&linkId=CPGT2YNBGEW3XWXJ&qid=1421333254&sr=8-7&keywords=pacsafe+cable)
+
+Make stuff in bag in hotel and on the road safer.
+
+2 [Carabiners](http://www.amazon.com/gp/product/B0001XFU24?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0001XFU24&linkCode=shr&tag=readingforyou-20&linkId=T3BM5GNIBX2QCWTM&qid=1421337701&sr=8-5&keywords=carabiner)
+
+
+[Compact Folding Tootbrush](http://www.amazon.com/gp/product/B0043YSQH8?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0043YSQH8&linkCode=shr&tag=readingforyou-20&linkId=AUDZFZLMRUYDCF6O&qid=1421338016&sr=8-6&keywords=folding+toothbrush)
+
+
+[Wellness Vitiams](http://www.vitaminshoppe.com/p/source-naturals-wellness-formula-180-tablets/sr-5041#.VNExfmTF8bR)
+Start taking 1 week before leaving and then on the enitre trip. 
+
+[Woman's Travel Purse](http://www.amazon.com/gp/product/B006QN2VKW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B006QN2VKW&linkCode=as2&tag=readingforyou-20&linkId=FB5OBGILLQLKZUHS)
+
+[Beyond Yoga Travel Legings](http://www.amazon.com/gp/product/B00M1G9AIY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00M1G9AIY&linkCode=as2&tag=readingforyou-20&linkId=I5KPRG2752CNCM52)
