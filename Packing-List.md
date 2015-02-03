@@ -50,6 +50,8 @@ These are incredible – probably the single most important piece of clothing in
 2 [ExOfficio Long Sleeve shirts](http://www.amazon.com/gp/product/B00FAN85H2?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00FAN85H2&linkCode=shr&tag=readingforyou-20&linkId=Q6YFWUR2OHNBTF72&=apparel&qid=1421336050&sr=1-17&keywords=exofficio+long+sleeve+shirt)
 Need this for evening bugs.
 
+[Asolo Hiking boot](https://www.google.com/shopping/product/9621332122275787485?q=asolo+hiking+boots&espv=2&biw=1616&bih=1346&bav=on.2,or.r_cp.r_qf.&bvm=bv.85076809,d.eXY&ion=1&tch=1&ech=1&psi=9jfRVMt8zL6CBPeOgbgD.1422997494497.5&prds=paur:ClkAsKraXyM-CiYms5HdIShz8fJ-A5yR89tFpxa-CilPyr3-QSD831V3LiNHwiPP2Zcb1vdndt6_vVncjLjbT2VYu3Tyaf1kpvCcUwJeAOuAovOziNYrbx254BIZAFPVH72vHxLnT_UBCkUUwmA3vXCRulzMvA&ei=_zfRVM7PIcuiNtCAhJgE&ved=0CKQDEKYrMBE) The GREATEST BOOT I HAVE EVER WORN! 7 years, 23 Countries.
+
 
 # Women Specific
 [ExOfficio Women's Give-N-Go Lacy Low Rise Bikini](http://www.amazon.com/ExOfficio-Womens-Give-N-Go-Lacy-Bikini/dp/B0043EW0M0/ref=pd_sim_sg_1?ie=UTF8&refRID=1GKEXKZZ0AZHWH8BFSZ4)
