@@ -3,23 +3,13 @@ Here is my full list that I actually go through and mark off on each trip.
 
 Here are some products I can't do without! 
 
-4 [Exofficio Give-n-go Boxer briefs](http://www.amazon.com/gp/product/B001M0MN16?ie=UTF8&camp=213733&creative=393177&creativeASIN=B001M0MN16&linkCode=shr&tag=readingforyou-20&linkId=THSSLARF3YVEETJ3&qid=1421335828&sr=8-1&keywords=exofficio+give+n+go%20) | [ExOfficio Women's Give-N-Go Lacy Low Rise Bikini](http://www.amazon.com/ExOfficio-Womens-Give-N-Go-Lacy-Bikini/dp/B0043EW0M0/ref=pd_sim_sg_1?ie=UTF8&refRID=1GKEXKZZ0AZHWH8BFSZ4)
-
-These are incredible – probably the single most important piece of clothing in my pack. Super lightweight, easy to wash, and they dry in about an hour. And they feel incredible and can easily double as spandex for underneath your running shorts. I definitely don’t need four pair, but it’s nice to not have to always be washing.
-
 
 2 [Quick Dry running socks](http://www.amazon.com/gp/product/B00IIKBOF4/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00IIKBOF4&linkCode=as2&tag=readingforyou-20&linkId=D7INYNRABVLEUUWA)
-
-[Womens Timberland Walking Shoes](http://www.google.com/aclk?sa=L&ai=CVO5RDzPRVITXLczshAS74IKQAfGztc4F2bbRvMcB2en9z8cCCAkQGyDezc8eKCJgycajiqSkxBHIAQeqBCZP0DoM9PnxvY4b1JyYWJiiLWpJ5uNc5en3ctv-td9GvZeo5Z9OlMAFBaAGJoAH24COFYgHAZAHAqgHpr4b4BKU6ImxicHL6Z8B&sig=AOD64_08CuLA8pNF0F3FF6iokwyKEq2H1w&adurl=http://rover.ebay.com/rover/1/711-117182-37290-0/2%3Fmtid%3D1588%26kwid%3D1%26crlp%3D53601919689_324272%26itemid%3D281525377906%26targetid%3D87946130649%26rpc%3D0.15%26rpc_upld_id%3D42729%26device%3Dc%26mpre%3Dhttp%253A%252F%252Fwww.ebay.com%252Fitm%252Flike%252F281525377906%253Flpid%253D82%2526chn%253Dps%26adtype%3Dpla&ctype=5&rct=j&q=&ei=DzPRVMCpKtLfsATNq4HYAg&ved=0CLoEEMM8MBw)
 
 [Eagle Creek Pack-It shoe sac](http://www.amazon.com/gp/product/B00F9S8RHG?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00F9S8RHG&linkCode=shr&tag=readingforyou-20&linkId=ENZZPX7VPOQ2AH66&=apparel&qid=1421334990&sr=1-1&keywords=eagle+creek+shoe+sac) 
 This doubles as a dirty clothes bag.
 
-[Eagle Creek Money Belt](http://www.amazon.com/gp/product/B0054IGUXO?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0054IGUXO&linkCode=shr&tag=readingforyou-20&linkId=VI3UEEUBMVHOYCKS&qid=1421335010&sr=8-4&keywords=eagle+creek+brown+money+belt)
 
-
-2 [ExOfficio Long Sleeve shirts](http://www.amazon.com/gp/product/B00FAN85H2?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00FAN85H2&linkCode=shr&tag=readingforyou-20&linkId=Q6YFWUR2OHNBTF72&=apparel&qid=1421336050&sr=1-17&keywords=exofficio+long+sleeve+shirt)
-Need this for evening bugs.
 
 [Quick Dry Towel](http://www.amazon.com/gp/product/B000AM82R6?ie=UTF8&camp=213733&creative=393177&creativeASIN=B000AM82R6&linkCode=shr&tag=readingforyou-20&linkId=DD2SATEHGFTJAGUX&=aps&qid=1421336191&sr=1-2-catcorr&keywords=Aquis+Adventure)
 I use this all the time. Mine is cheap from Wal-Mart.
@@ -44,12 +34,30 @@ Make stuff in bag in hotel and on the road safer.
 2 [Carabiners](http://www.amazon.com/gp/product/B0001XFU24?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0001XFU24&linkCode=shr&tag=readingforyou-20&linkId=T3BM5GNIBX2QCWTM&qid=1421337701&sr=8-5&keywords=carabiner)
 
 
+[Eagle Creek Money Belt](http://www.amazon.com/gp/product/B0054IGUXO?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0054IGUXO&linkCode=shr&tag=readingforyou-20&linkId=VI3UEEUBMVHOYCKS&qid=1421335010&sr=8-4&keywords=eagle+creek+brown+money+belt)
+
 [Compact Folding Tootbrush](http://www.amazon.com/gp/product/B0043YSQH8?ie=UTF8&camp=213733&creative=393177&creativeASIN=B0043YSQH8&linkCode=shr&tag=readingforyou-20&linkId=AUDZFZLMRUYDCF6O&qid=1421338016&sr=8-6&keywords=folding+toothbrush)
 
 
 [Wellness Vitiams](http://www.vitaminshoppe.com/p/source-naturals-wellness-formula-180-tablets/sr-5041#.VNExfmTF8bR)
 Start taking 1 week before leaving and then on the enitre trip. 
 
+# Men Specific
+
+4 [Exofficio Give-n-go Boxer briefs](http://www.amazon.com/gp/product/B001M0MN16?ie=UTF8&camp=213733&creative=393177&creativeASIN=B001M0MN16&linkCode=shr&tag=readingforyou-20&linkId=THSSLARF3YVEETJ3&qid=1421335828&sr=8-1&keywords=exofficio+give+n+go%20)
+These are incredible – probably the single most important piece of clothing in my pack. Super lightweight, easy to wash, and they dry in about an hour. And they feel incredible and can easily double as spandex for underneath your running shorts. I definitely don’t need four pair, but it’s nice to not have to always be washing.
+
+2 [ExOfficio Long Sleeve shirts](http://www.amazon.com/gp/product/B00FAN85H2?ie=UTF8&camp=213733&creative=393177&creativeASIN=B00FAN85H2&linkCode=shr&tag=readingforyou-20&linkId=Q6YFWUR2OHNBTF72&=apparel&qid=1421336050&sr=1-17&keywords=exofficio+long+sleeve+shirt)
+Need this for evening bugs.
+
+
+# Women Specific
+[ExOfficio Women's Give-N-Go Lacy Low Rise Bikini](http://www.amazon.com/ExOfficio-Womens-Give-N-Go-Lacy-Bikini/dp/B0043EW0M0/ref=pd_sim_sg_1?ie=UTF8&refRID=1GKEXKZZ0AZHWH8BFSZ4)
+
 [Woman's Travel Purse](http://www.amazon.com/gp/product/B006QN2VKW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B006QN2VKW&linkCode=as2&tag=readingforyou-20&linkId=FB5OBGILLQLKZUHS)
 
 [Beyond Yoga Travel Legings](http://www.amazon.com/gp/product/B00M1G9AIY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00M1G9AIY&linkCode=as2&tag=readingforyou-20&linkId=I5KPRG2752CNCM52)
+
+[Long Maxi Skirts](http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=long+travel+skirt&rh=i%3Aaps%2Ck%3Along+travel+skirt)
+
+[Womens Timberland Walking Shoes](http://www.google.com/aclk?sa=L&ai=CVO5RDzPRVITXLczshAS74IKQAfGztc4F2bbRvMcB2en9z8cCCAkQGyDezc8eKCJgycajiqSkxBHIAQeqBCZP0DoM9PnxvY4b1JyYWJiiLWpJ5uNc5en3ctv-td9GvZeo5Z9OlMAFBaAGJoAH24COFYgHAZAHAqgHpr4b4BKU6ImxicHL6Z8B&sig=AOD64_08CuLA8pNF0F3FF6iokwyKEq2H1w&adurl=http://rover.ebay.com/rover/1/711-117182-37290-0/2%3Fmtid%3D1588%26kwid%3D1%26crlp%3D53601919689_324272%26itemid%3D281525377906%26targetid%3D87946130649%26rpc%3D0.15%26rpc_upld_id%3D42729%26device%3Dc%26mpre%3Dhttp%253A%252F%252Fwww.ebay.com%252Fitm%252Flike%252F281525377906%253Flpid%253D82%2526chn%253Dps%26adtype%3Dpla&ctype=5&rct=j&q=&ei=DzPRVMCpKtLfsATNq4HYAg&ved=0CLoEEMM8MBw)
