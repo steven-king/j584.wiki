@@ -1,3 +1,7 @@
+Here is my full list that I actually go through and mark off on each trip.
+[Packing List](https://github.com/steven-king/j584/blob/master/Packing%20List.xls?raw=true)
+
+Here are some products I can't do without! 
 
 4 [Exofficio Give-n-go Boxer briefs](http://www.amazon.com/gp/product/B001M0MN16?ie=UTF8&camp=213733&creative=393177&creativeASIN=B001M0MN16&linkCode=shr&tag=readingforyou-20&linkId=THSSLARF3YVEETJ3&qid=1421335828&sr=8-1&keywords=exofficio+give+n+go%20) | [ExOfficio Women's Give-N-Go Lacy Low Rise Bikini](http://www.amazon.com/ExOfficio-Womens-Give-N-Go-Lacy-Bikini/dp/B0043EW0M0/ref=pd_sim_sg_1?ie=UTF8&refRID=1GKEXKZZ0AZHWH8BFSZ4)
 
